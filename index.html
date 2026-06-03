@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EL PULSO | Periódico Digital</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Barlow+Condensed:wght@400;600;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-top">
+      <span class="date-tag">Lunes, 2 de junio de 2026</span>
+      <div class="logo-wrap">
+        <span class="logo-el">EL</span>
+        <span class="logo-pulso">PULSO</span>
+      </div>
+      <span class="edition-tag">Edición Digital Nº 001</span>
+    </div>
+
+    <!-- NAV MENU -->
+    <nav class="main-nav">
+      <button class="nav-btn active" data-section="deportes" data-color="#FF3B3B">
+        <span class="nav-icon">⚽</span> Deportes
+      </button>
+      <button class="nav-btn" data-section="arte" data-color="#A855F7">
+        <span class="nav-icon">🎨</span> Arte
+      </button>
+      <button class="nav-btn" data-section="moda" data-color="#EC4899">
+        <span class="nav-icon">👗</span> Moda
+      </button>
+      <button class="nav-btn" data-section="comida" data-color="#F97316">
+        <span class="nav-icon">🍜</span> Comida
+      </button>
+      <button class="nav-btn" data-section="video" data-color="#14B8A6">
+        <span class="nav-icon">▶</span> Video
+      </button>
+    </nav>
+
+    <div class="accent-bar" id="accentBar"></div>
+  </header>
+
+  <!-- BREAKING NEWS TICKER -->
+  <div class="ticker-wrap" id="tickerWrap">
+    <span class="ticker-label">AHORA</span>
+    <div class="ticker-track">
+      <span class="ticker-item">🔴 ÚLTIMA HORA: Gran partido esta noche en el estadio azteca &nbsp;•&nbsp; 🎨 Exposición internacional de arte llega a la Ciudad de México &nbsp;•&nbsp; 👗 Semana de la moda: tendencias que dominan el 2026 &nbsp;•&nbsp; 🍜 Los mejores tacos de la CDMX según chefs estrella &nbsp;•&nbsp; ▶ Nuevo documental viral supera 50 millones de vistas &nbsp;•&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- SECCIÓN DEPORTES -->
+    <section class="content-section active" id="deportes">
+      <div class="section-hero" style="--accent:#FF3B3B">
+        <div class="hero-badge">DEPORTES</div>
+        <h1 class="hero-title">Liga MX: La Batalla por el Trono</h1>
+        <p class="hero-sub">Los equipos más poderosos de México definen el campeonato en una final épica que nadie olvidará.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card card-big" style="--c:#FF3B3B">
+          <div class="card-img sport1"></div>
+          <div class="card-body">
+            <span class="card-tag">FÚTBOL</span>
+            <h2>América vs Chivas: Clásico del Siglo en el Azteca</h2>
+            <p>Un duelo sin precedentes frente a más de 87,000 aficionados marcó una nueva era en el fútbol mexicano.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#FF3B3B">
+          <div class="card-body">
+            <span class="card-tag">BOXEO</span>
+            <h2>Canelo Álvarez anuncia su regreso con nuevo rival</h2>
+            <p>El campeón mexicano preparó una batalla que prometemos: será histórica.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#FF3B3B">
+          <div class="card-body">
+            <span class="card-tag">NBA</span>
+            <h2>México podría tener su propia franquicia de la NBA</h2>
+            <p>Las negociaciones avanzan y la expansión se vuelve cada vez más probable.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#FF3B3B">
+          <div class="card-body">
+            <span class="card-tag">ATLETISMO</span>
+            <h2>Atletas mexicanos dominan el podio en Juegos Panamericanos</h2>
+            <p>Tres oros, dos platas y un bronce: la delegación nacional brilla con luz propia.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN ARTE -->
+    <section class="content-section" id="arte">
+      <div class="section-hero" style="--accent:#A855F7">
+        <div class="hero-badge">ARTE</div>
+        <h1 class="hero-title">El Renacimiento del Arte Urbano</h1>
+        <p class="hero-sub">Las calles de México se convierten en museos a cielo abierto. Muralistas contemporáneos transforman la ciudad.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card card-big" style="--c:#A855F7">
+          <div class="card-img arte1"></div>
+          <div class="card-body">
+            <span class="card-tag">EXPOSICIÓN</span>
+            <h2>Frida Reimaginada: Homenaje Internacional en el Museo del Palacio</h2>
+            <p>Artistas de 30 países interpretan a Frida Kahlo en una muestra que ya es la más visitada del año.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#A855F7">
+          <div class="card-body">
+            <span class="card-tag">MÚSICA</span>
+            <h2>Festival Vive Latino: cartel completo revelado</h2>
+            <p>Bandas nacionales e internacionales llenarán el Foro Sol durante tres días.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#A855F7">
+          <div class="card-body">
+            <span class="card-tag">CINE</span>
+            <h2>Película mexicana favorita al Óscar de mejor película internacional</h2>
+            <p>La producción nacional arrasa en festivales y conquista corazones globales.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#A855F7">
+          <div class="card-body">
+            <span class="card-tag">TEATRO</span>
+            <h2>Bellas Artes presenta temporada más ambiciosa de su historia</h2>
+            <p>Ópera, danza contemporánea y teatro en 12 espectáculos que no te puedes perder.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN MODA -->
+    <section class="content-section" id="moda">
+      <div class="section-hero" style="--accent:#EC4899">
+        <div class="hero-badge">MODA</div>
+        <h1 class="hero-title">México en la Vanguardia Global de la Moda</h1>
+        <p class="hero-sub">Diseñadores mexicanos conquistan las pasarelas de París, Milán y Nueva York con propuestas únicas.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card card-big" style="--c:#EC4899">
+          <div class="card-img moda1"></div>
+          <div class="card-body">
+            <span class="card-tag">PASARELA</span>
+            <h2>Colores Tierra: La Paleta Que Define el Otoño 2026</h2>
+            <p>Ocres, terracota y verdes musgo dominan las colecciones de los diseñadores más influyentes del momento.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#EC4899">
+          <div class="card-body">
+            <span class="card-tag">SOSTENIBLE</span>
+            <h2>Moda circular: la revolución de ropa sin desperdicio</h2>
+            <p>Marcas mexicanas lideran el movimiento global hacia una industria más responsable.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#EC4899">
+          <div class="card-body">
+            <span class="card-tag">TENDENCIA</span>
+            <h2>El regreso del huipil: tradición que conquista el mundo</h2>
+            <p>Las prendas artesanales de Oaxaca y Chiapas se posicionan en tiendas de lujo internacionales.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#EC4899">
+          <div class="card-body">
+            <span class="card-tag">BELLEZA</span>
+            <h2>Ingredientes prehispánicos conquistan la industria cosmética global</h2>
+            <p>Cacao, nopal y copal se convierten en los activos más demandados en skincare de lujo.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN COMIDA -->
+    <section class="content-section" id="comida">
+      <div class="section-hero" style="--accent:#F97316">
+        <div class="hero-badge">COMIDA</div>
+        <h1 class="hero-title">La Gastronomía Mexicana Conquista el Mundo</h1>
+        <p class="hero-sub">Tres restaurantes mexicanos en el top 10 mundial. La cocina prehispánica renace con sabores contemporáneos.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card card-big" style="--c:#F97316">
+          <div class="card-img comida1"></div>
+          <div class="card-body">
+            <span class="card-tag">GOURMET</span>
+            <h2>Pujol: El Arte de Transformar el Mole en Alta Cocina</h2>
+            <p>Enrique Olvera presenta su menú más audaz, con un mole madre de 2,847 días de antigüedad.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#F97316">
+          <div class="card-body">
+            <span class="card-tag">STREET FOOD</span>
+            <h2>La guía definitiva de tacos de canasta en CDMX</h2>
+            <p>10 puestos que los capitalinos guardan como secreto y que todo visitante debe conocer.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#F97316">
+          <div class="card-body">
+            <span class="card-tag">RECETA</span>
+            <h2>Pozole rojo: la receta ancestral que nunca falla</h2>
+            <p>Paso a paso para preparar el platillo más reconfortante de la cocina mexicana.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+        <article class="card" style="--c:#F97316">
+          <div class="card-body">
+            <span class="card-tag">VINOS Y MEZCAL</span>
+            <h2>Valle de Guadalupe: el Napa Valley mexicano que asombra al mundo</h2>
+            <p>Bodegas de Baja California compiten de tú a tú con los mejores vinos europeos.</p>
+            <button class="read-btn">Leer más →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN VIDEO -->
+    <section class="content-section" id="video">
+      <div class="section-hero" style="--accent:#14B8A6">
+        <div class="hero-badge">VIDEO</div>
+        <h1 class="hero-title">Los Videos Que México Está Viendo Ahora</h1>
+        <p class="hero-sub">Documentales, entrevistas exclusivas y reportajes en video que marcan la agenda nacional.</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card" style="--c:#14B8A6">
+          <div class="video-thumb v1">
+            <button class="play-btn" onclick="this.parentElement.parentElement.classList.add('playing')">
+              <span class="play-icon">▶</span>
+            </button>
+            <div class="video-player-mock">
+              <div class="video-placeholder">
+                <span>📹 Video Player</span>
+                <p>Documental: Los Secretos del Subsuelo de CDMX</p>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <span class="card-tag">DOCUMENTAL</span>
+            <h3>Los Secretos del Subsuelo de la Ciudad de México</h3>
+            <span class="video-meta">⏱ 48 min &nbsp;•&nbsp; 👁 2.3M vistas</span>
+          </div>
+        </div>
+        <div class="video-card" style="--c:#14B8A6">
+          <div class="video-thumb v2">
+            <button class="play-btn" onclick="this.parentElement.parentElement.classList.add('playing')">
+              <span class="play-icon">▶</span>
+            </button>
+            <div class="video-player-mock">
+              <div class="video-placeholder">
+                <span>📹 Video Player</span>
+                <p>Entrevista: El ascenso de los emprendedores Gen Z en México</p>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <span class="card-tag">ENTREVISTA</span>
+            <h3>El Ascenso de los Emprendedores Gen Z en México</h3>
+            <span class="video-meta">⏱ 22 min &nbsp;•&nbsp; 👁 1.1M vistas</span>
+          </div>
+        </div>
+        <div class="video-card" style="--c:#14B8A6">
+          <div class="video-thumb v3">
+            <button class="play-btn" onclick="this.parentElement.parentElement.classList.add('playing')">
+              <span class="play-icon">▶</span>
+            </button>
+            <div class="video-player-mock">
+              <div class="video-placeholder">
+                <span>📹 Video Player</span>
+                <p>Reporte especial: Selva Lacandona, el pulmón de México</p>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <span class="card-tag">NATURALEZA</span>
+            <h3>Selva Lacandona: El Pulmón de México en Peligro</h3>
+            <span class="video-meta">⏱ 35 min &nbsp;•&nbsp; 👁 890K vistas</span>
+          </div>
+        </div>
+        <div class="video-card" style="--c:#14B8A6">
+          <div class="video-thumb v4">
+            <button class="play-btn" onclick="this.parentElement.parentElement.classList.add('playing')">
+              <span class="play-icon">▶</span>
+            </button>
+            <div class="video-player-mock">
+              <div class="video-placeholder">
+                <span>📹 Video Player</span>
+                <p>Especial: 24 horas en el Metro de la CDMX</p>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <span class="card-tag">ESPECIAL</span>
+            <h3>24 Horas en el Metro: La Ciudad Que Nunca Duerme</h3>
+            <span class="video-meta">⏱ 55 min &nbsp;•&nbsp; 👁 3.7M vistas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">EL PULSO</div>
+      <p>© 2026 El Pulso · Todos los derechos reservados · Ciudad de México</p>
+      <div class="footer-links">
+        <a href="#">Contacto</a>
+        <a href="#">Publicidad</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Suscribirse</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
